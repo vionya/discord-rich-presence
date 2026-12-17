@@ -14,8 +14,10 @@ const ENV_KEYS: [&str; 4] = ["XDG_RUNTIME_DIR", "TMPDIR", "TMP", "TEMP"];
 const APP_SUBPATHS: [&str; 7] = [
     "",
     "app/com.discordapp.Discord/",
+    "app/com.discordapp.DiscordCanary/",
     "app/dev.vencord.Vesktop/",
     ".flatpak/com.discordapp.Discord/xdg-run/",
+    ".flatpak/com.discordapp.DiscordCanary/xdg-run/",
     ".flatpak/dev.vencord.Vesktop/xdg-run/",
     "snap.discord-canary/",
     "snap.discord/",
