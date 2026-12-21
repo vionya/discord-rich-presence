@@ -11,7 +11,7 @@ use std::{
 // Environment keys to search for the Discord pipe
 const ENV_KEYS: [&str; 4] = ["XDG_RUNTIME_DIR", "TMPDIR", "TMP", "TEMP"];
 
-const APP_SUBPATHS: [&str; 7] = [
+const APP_SUBPATHS: [&str; 9] = [
     "",
     "app/com.discordapp.Discord/",
     "app/com.discordapp.DiscordCanary/",
